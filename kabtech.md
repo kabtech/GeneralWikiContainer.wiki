@@ -1,4 +1,4 @@
-![kabtech](https://avatars3.githubusercontent.com/u/25874959?s=460&v=4 | width=80)
+![kabtech](https://avatars3.githubusercontent.com/u/25874959?s=460&v=4 =80x80)
 
 ### Thanks for visiting
 
